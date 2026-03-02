@@ -1,0 +1,68 @@
+{
+  "title": "Sport Bikes",
+  "banner_img": "images/sportbikes/banner.jpg",
+  "slogan": "Speed, aerodynamics and performance",
+
+  "categories": [
+    {
+      "category_title": "Supersport",
+      "category_image": "images/sportbikes/supersport.jpg",
+      "category_text": "High-revving motorcycles designed for track-focused performance and aggressive riding.",
+      "category_items": [
+        {
+          "category_item_title": "Yamaha R6",
+          "category_item_href": "https://www.yamaha-motor.eu"
+        },
+        {
+          "category_item_title": "Kawasaki ZX-6R",
+          "category_item_href": "https://www.kawasaki.eu"
+        }
+      ]
+    },
+    {
+      "category_title": "Superbike",
+      "category_image": "images/sportbikes/superbike.jpg",
+      "category_text": "bla bla bla bla bla bla ",
+      "category_items": [
+        {
+          "category_item_title": "BMW S1000RR",
+          "category_item_href": "https://www.bmw-motorrad.com"
+        },
+        {
+          "category_item_title": "Ducati Panigale V4",
+          "category_item_href": "https://www.ducati.com"
+        }
+      ]
+    },
+    {
+      "category_title": "Track Focused",
+      "category_image": "images/sportbikes/track.jpg",
+      "category_text": "Motorcycles built primarily for circuit use with lightweight components and race setups.",
+      "category_items": [
+        {
+          "category_item_title": "KTM RC 8C",
+          "category_item_href": "https://www.ktm.com"
+        },
+        {
+          "category_item_title": "Aprilia RSV4",
+          "category_item_href": "https://www.aprilia.com"
+        }
+      ]
+    },
+    {
+      "category_title": "Entry Level Sport",
+      "category_image": "images/sportbikes/entry.jpg",
+      "category_text": "Accessible sport motorcycles suitable for beginners and everyday riding.",
+      "category_items": [
+        {
+          "category_item_title": "Kawasaki Ninja 400",
+          "category_item_href": "https://www.kawasaki.eu"
+        },
+        {
+          "category_item_title": "Yamaha R3",
+          "category_item_href": "https://www.yamaha-motor.eu"
+        }
+      ]
+    }
+  ]
+}
