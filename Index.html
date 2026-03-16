@@ -1,128 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Motorcycles Overview</title>
-  <style>
-    body { font-family: Arial, sans-serif; margin: 20px; }
-    img { max-width: 600px; height: auto; display: block; margin-bottom: 10px; }
-    h1 { color: darkblue; border-bottom: 2px solid #000; padding-bottom: 5px; margin-top: 40px; }
-    h2 { color: darkred; margin-top: 20px; }
-    ul { margin-left: 20px; }
-  </style>
+<meta charset="UTF-8">
+<title>Motorcycles</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+img{
+    max-width:500px;
+    display:block;
+    margin-bottom:10px;
+}
+
+h1{
+    border-bottom:2px solid black;
+    margin-top:50px;
+}
+
+h2{
+    margin-top:25px;
+}
+
+</style>
+
 </head>
 <body>
 
-<!-- Sport Bikes -->
-<h1>Sport Bikes</h1>
-<p>Speed, aerodynamics and performance</p>
-<img src="images/sportbikes/banner.jpg" alt="Sport Bikes Banner">
+<div id="content"></div>
 
-<h2>Supersport</h2>
-<p>High-revving motorcycles designed for track-focused performance and aggressive riding.</p>
-<img src="images/sportbikes/supersport.jpg" alt="Supersport">
-<ul>
-  <li><a href="https://www.yamaha-motor.eu">Yamaha R6</a></li>
-  <li><a href="https://www.kawasaki.eu">Kawasaki ZX-6R</a></li>
-</ul>
+<script>
 
-<h2>Superbike</h2>
-<p>Powerful sport motorcycles for maximum speed and track performance.</p>
-<img src="images/sportbikes/superbike.jpg" alt="Superbike">
-<ul>
-  <li><a href="https://www.bmw-motorrad.com">BMW S1000RR</a></li>
-  <li><a href="https://www.ducati.com">Ducati Panigale V4</a></li>
-</ul>
+function loadJSON(file){
 
-<h2>Track Focused</h2>
-<p>Motorcycles built primarily for circuit use with lightweight components and race setups.</p>
-<img src="images/sportbikes/track.jpg" alt="Track Focused">
-<ul>
-  <li><a href="https://www.ktm.com">KTM RC 8C</a></li>
-  <li><a href="https://www.aprilia.com">Aprilia RSV4</a></li>
-</ul>
+fetch(file)
+.then(function(response){
+    return response.json();
+})
+.then(function(data){
 
-<h2>Entry Level Sport</h2>
-<p>Accessible sport motorcycles suitable for beginners and everyday riding.</p>
-<img src="images/sportbikes/entry.jpg" alt="Entry Level Sport">
-<ul>
-  <li><a href="https://www.kawasaki.eu">Kawasaki Ninja 400</a></li>
-  <li><a href="https://www.yamaha-motor.eu">Yamaha R3</a></li>
-</ul>
+    let container = document.getElementById("content");
 
-<!-- Naked Bikes -->
-<h1>Naked Bikes</h1>
-<p>Raw power, agility, and urban performance</p>
-<img src="images/nakedbikes/banner.jpg" alt="Naked Bikes Banner">
+    // TITLE
+    let title = document.createElement("h1");
+    title.innerText = data.title;
+    container.appendChild(title);
 
-<h2>Lightweight Naked</h2>
-<p>Agile, lightweight bikes designed for city riding and fun weekend trips.</p>
-<img src="images/nakedbikes/lightweight.jpg" alt="Lightweight Naked">
-<ul>
-  <li><a href="https://www.ktm.com">KTM Duke 390</a></li>
-  <li><a href="https://www.yamaha-motor.eu">Yamaha MT-03</a></li>
-</ul>
+    // SLOGAN
+    let slogan = document.createElement("p");
+    slogan.innerText = data.slogan;
+    container.appendChild(slogan);
 
-<h2>Middleweight Naked</h2>
-<p>Versatile bikes with enough power for highway rides while staying manageable in traffic.</p>
-<img src="images/nakedbikes/middleweight.jpg" alt="Middleweight Naked">
-<ul>
-  <li><a href="https://www.ktm.com">KTM 790 Duke</a></li>
-  <li><a href="https://www.yamaha-motor.eu">Yamaha MT-07</a></li>
-</ul>
+    // BANNER IMAGE
+    let banner = document.createElement("img");
+    banner.src = data.banner_img;
+    container.appendChild(banner);
 
-<h2>Heavyweight Naked</h2>
-<p>Powerful naked motorcycles for experienced riders, combining muscle and street style.</p>
-<img src="images/nakedbikes/heavyweight.jpg" alt="Heavyweight Naked">
-<ul>
-  <li><a href="https://www.ktm.com">KTM 1290 Super Duke R</a></li>
-  <li><a href="https://www.yamaha-motor.eu">Yamaha MT-10</a></li>
-</ul>
+    // CATEGORIES
+    data.categories.forEach(function(category){
 
-<h2>Retro Naked</h2>
-<p>Classic-inspired naked bikes with modern performance and retro aesthetics.</p>
-<img src="images/nakedbikes/retro.jpg" alt="Retro Naked">
-<ul>
-  <li><a href="https://www.honda.com">Honda CB1000R</a></li>
-  <li><a href="https://www.kawasaki.eu">Kawasaki Z900RS</a></li>
-</ul>
+        let h2 = document.createElement("h2");
+        h2.innerText = category.category_title;
+        container.appendChild(h2);
 
-<!-- Enduro Bikes -->
-<h1>Enduro Bikes</h1>
-<p>Adventure, durability, and off-road mastery</p>
-<img src="images/enduro/banner.jpg" alt="Enduro Bikes Banner">
+        let img = document.createElement("img");
+        img.src = category.category_image;
+        container.appendChild(img);
 
-<h2>Lightweight Enduro</h2>
-<p>Small, nimble bikes designed for trail riding and off-road fun.</p>
-<img src="images/enduro/lightweight.jpg" alt="Lightweight Enduro">
-<ul>
-  <li><a href="https://www.ktm.com">KTM EXC 250</a></li>
-  <li><a href="https://www.husqvarna-motorcycles.com">Husqvarna TE 250i</a></li>
-</ul>
+        let text = document.createElement("p");
+        text.innerText = category.category_text;
+        container.appendChild(text);
 
-<h2>Middleweight Enduro</h2>
-<p>Versatile enduro bikes for longer trails and mixed terrain riding.</p>
-<img src="images/enduro/middleweight.jpg" alt="Middleweight Enduro">
-<ul>
-  <li><a href="https://www.ktm.com">KTM 500 EXC-F</a></li>
-  <li><a href="https://www.betamotor.com">Beta RR 500</a></li>
-</ul>
+        let ul = document.createElement("ul");
 
-<h2>Heavyweight Enduro</h2>
-<p>Powerful enduro bikes for challenging off-road and extreme conditions.</p>
-<img src="images/enduro/heavyweight.jpg" alt="Heavyweight Enduro">
-<ul>
-  <li><a href="https://www.husqvarna-motorcycles.com">Husqvarna FE 501</a></li>
-  <li><a href="https://www.ktm.com">KTM 530 EXC</a></li>
-</ul>
+        category.category_items.forEach(function(item){
 
-<h2>Retro / Classic Enduro</h2>
-<p>Classic enduro bikes combining vintage style with modern off-road performance.</p>
-<img src="images/enduro/retro.jpg" alt="Retro Enduro">
-<ul>
-  <li><a href="https://www.fanticmotor.com">Fantic Caballero 500</a></li>
-  <li><a href="https://www.yamaha-motor.eu">Yamaha XT500</a></li>
-</ul>
+            let li = document.createElement("li");
+
+            let link = document.createElement("a");
+            link.href = item.category_item_href;
+            link.innerText = item.category_item_title;
+            link.target = "_blank";
+
+            li.appendChild(link);
+            ul.appendChild(li);
+
+        });
+
+        container.appendChild(ul);
+
+    });
+
+});
+
+}
+
+loadJSON("sport.json");
+loadJSON("naked.json");
+loadJSON("enduro.json");
+
+</script>
 
 </body>
 </html>
