@@ -1,0 +1,68 @@
+{
+  "title": "Enduro Bikes",
+  "banner_img": "images/enduro/banner.jpg",
+  "slogan": "Adventure, durability, and off-road mastery",
+
+  "categories": [
+    {
+      "category_title": "Lightweight Enduro",
+      "category_image": "images/enduro/lightweight.jpg",
+      "category_text": "Small, nimble bikes designed for trail riding and off-road fun.",
+      "category_items": [
+        {
+          "category_item_title": "KTM EXC 250",
+          "category_item_href": "https://www.ktm.com"
+        },
+        {
+          "category_item_title": "Husqvarna TE 250i",
+          "category_item_href": "https://www.husqvarna-motorcycles.com"
+        }
+      ]
+    },
+    {
+      "category_title": "Middleweight Enduro",
+      "category_image": "images/enduro/middleweight.jpg",
+      "category_text": "Versatile enduro bikes for longer trails and mixed terrain riding.",
+      "category_items": [
+        {
+          "category_item_title": "KTM 500 EXC-F",
+          "category_item_href": "https://www.ktm.com"
+        },
+        {
+          "category_item_title": "Beta RR 500",
+          "category_item_href": "https://www.betamotor.com"
+        }
+      ]
+    },
+    {
+      "category_title": "Heavyweight Enduro",
+      "category_image": "images/enduro/heavyweight.jpg",
+      "category_text": "Powerful enduro bikes for challenging off-road and extreme conditions.",
+      "category_items": [
+        {
+          "category_item_title": "Husqvarna FE 501",
+          "category_item_href": "https://www.husqvarna-motorcycles.com"
+        },
+        {
+          "category_item_title": "KTM 530 EXC",
+          "category_item_href": "https://www.ktm.com"
+        }
+      ]
+    },
+    {
+      "category_title": "Retro / Classic Enduro",
+      "category_image": "images/enduro/retro.jpg",
+      "category_text": "Classic enduro bikes combining vintage style with modern off-road performance.",
+      "category_items": [
+        {
+          "category_item_title": "Fantic Caballero 500",
+          "category_item_href": "https://www.fanticmotor.com"
+        },
+        {
+          "category_item_title": "Yamaha XT500",
+          "category_item_href": "https://www.yamaha-motor.eu"
+        }
+      ]
+    }
+  ]
+}

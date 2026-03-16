@@ -1,0 +1,68 @@
+{
+  "title": "Naked Bikes",
+  "banner_img": "images/nakedbikes/banner.jpg",
+  "slogan": "Raw power, agility, and urban performance",
+
+  "categories": [
+    {
+      "category_title": "Lightweight Naked",
+      "category_image": "images/nakedbikes/lightweight.jpg",
+      "category_text": "Agile, lightweight bikes designed for city riding and fun weekend trips.",
+      "category_items": [
+        {
+          "category_item_title": "KTM Duke 390",
+          "category_item_href": "https://www.ktm.com"
+        },
+        {
+          "category_item_title": "Yamaha MT-03",
+          "category_item_href": "https://www.yamaha-motor.eu"
+        }
+      ]
+    },
+    {
+      "category_title": "Middleweight Naked",
+      "category_image": "images/nakedbikes/middleweight.jpg",
+      "category_text": "Versatile bikes with enough power for highway rides while staying manageable in traffic.",
+      "category_items": [
+        {
+          "category_item_title": "KTM 790 Duke",
+          "category_item_href": "https://www.ktm.com"
+        },
+        {
+          "category_item_title": "Yamaha MT-07",
+          "category_item_href": "https://www.yamaha-motor.eu"
+        }
+      ]
+    },
+    {
+      "category_title": "Heavyweight Naked",
+      "category_image": "images/nakedbikes/heavyweight.jpg",
+      "category_text": "Powerful naked motorcycles for experienced riders, combining muscle and street style.",
+      "category_items": [
+        {
+          "category_item_title": "KTM 1290 Super Duke R",
+          "category_item_href": "https://www.ktm.com"
+        },
+        {
+          "category_item_title": "Yamaha MT-10",
+          "category_item_href": "https://www.yamaha-motor.eu"
+        }
+      ]
+    },
+    {
+      "category_title": "Retro Naked",
+      "category_image": "images/nakedbikes/retro.jpg",
+      "category_text": "Classic-inspired naked bikes with modern performance and retro aesthetics.",
+      "category_items": [
+        {
+          "category_item_title": "Honda CB1000R",
+          "category_item_href": "https://www.honda.com"
+        },
+        {
+          "category_item_title": "Kawasaki Z900RS",
+          "category_item_href": "https://www.kawasaki.eu"
+        }
+      ]
+    }
+  ]
+}
